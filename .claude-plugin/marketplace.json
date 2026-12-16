@@ -1,8 +1,10 @@
 {
   "name": "mildcode",
-  "owner": { "name": "마일드코드" },
+  "owner": {
+    "name": "마일드코드"
+  },
   "metadata": {
-    "description": "마일드코드 영상에서 선물로 드리는 Claude Code 플러그인 모음"
+    "description": "마일드코드 영상에서 선물로 드리는 클로드 코드 플러그인 모음"
   },
   "plugins": []
 }

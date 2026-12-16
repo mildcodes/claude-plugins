@@ -1,11 +1,11 @@
-# mildcode Claude Code 플러그인
+# 마일드코드 클로드 코드 플러그인
 
-유튜브 채널 마일드코드의 영상에서 선물로 드리는 Claude Code 플러그인 모음입니다.
+유튜브 채널 마일드코드의 영상에서 선물로 드리는 클로드 코드 플러그인 모음입니다.
 목록과 설명은 [mildcode.me/tools](https://mildcode.me/tools) 에서 볼 수 있습니다.
 
 ## 설치
 
-Claude Code 대화창에 붙여 넣으세요. 마켓플레이스 추가는 처음 한 번만 하면 됩니다.
+클로드 코드 대화창에 붙여 넣으세요. 마켓플레이스 추가는 처음 한 번만 하면 됩니다.
 
 ```
 /plugin marketplace add mildcodes/claude-plugins
@@ -21,10 +21,12 @@ Claude Code 대화창에 붙여 넣으세요. 마켓플레이스 추가는 처�
 {
   "name": "polaris",
   "source": { "source": "github", "repo": "retemper/polaris" },
-  "description": "한 줄 설명",
-  "category": "productivity"
+  "description": "코드를 쓰기 전에 미션과 스펙부터 세우게 합니다"
 }
 ```
 
-`name` 은 mildcode.me 에 등록한 플러그인 이름과 같아야 합니다.
-다르면 사이트에 적힌 설치 명령어가 실패합니다. 이 저장소를 먼저 고치고 푸시한 뒤 사이트에 등록합니다.
+- **설명(`description`)은 한국어로 씁니다.** 설치 화면에 그대로 보이는 문장입니다.
+  원본 저장소의 설명이 영어여도 여기서는 한국어로 적습니다. 사이트 배포 전 점검이
+  한국어가 아닌 설명을 막습니다.
+- **`name` 은 mildcode.me 에 등록한 플러그인 이름과 같아야 합니다.** 다르면 사이트에
+  적힌 설치 명령어가 실패합니다. 이 저장소를 먼저 고치고 푸시한 뒤 사이트에 등록합니다.
